@@ -1,0 +1,12 @@
+[
+  {
+    "id": "client1",
+    "client_name": "John Smith",
+    "company": "Acme Inc"
+  },
+  {
+    "id": "client2",
+    "client_name": "Anna Brown",
+    "company": "Globex Corporation"
+  }
+]
